@@ -15,4 +15,4 @@ Extend help retrieving API from `get(page_name)` to `get/post(page_name, cell_da
 ### Milestone plan
 
 1. Extension
-1.1
+1.1 Create a clear extension for cell help box
