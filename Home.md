@@ -17,14 +17,14 @@ Extend help retrieving API from `get(page_name)` to `get/post(page_name, cell_da
 * Extension
 1. Create a clear extension for cell help box
 2. Detecting for Windows.Live account from Jupyter
-3. Extend the help page request
-4. More stable notebook update
+3. Extend the help page web request
+4. More stable notebook update mechanism
 5. Testing coverage
 * Server
 1. Sessions (client and server side) for store Windows.Live sessions
 2. Database migrations
 3. Extend help retrieving API from `get(page_name)` to `get/post(page_name, cell_data, WL_user)`.
 4. Questions queue for assigning teachers. Commenting-answering for comments.
-5. Upload content (ipynb, html pages) with team moderation. Use git? How to be with html-reach contetn?
+5. Upload content (ipynb, html pages) with team moderation. Use git? How to be with html-reach content?
 6. Testing coverage
 * Project support
