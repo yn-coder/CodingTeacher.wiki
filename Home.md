@@ -17,8 +17,8 @@ Extend help retrieving API from `get(page_name)` to `get/post(page_name, cell_da
 1. Extension
   1.1. Create a clear extension for cell help box
   1.2. Detecting for Windows.Live account from Jupyter
-1.3. Extend the help page request
-1.4. More stable notebook update
+* Extend the help page request
+* More stable notebook update
 1.5. Testing coverage?
 2. Server
 2.1. Sessions (client and server side) for store Windows.Live sessions
