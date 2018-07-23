@@ -10,4 +10,4 @@ Write (extend) jupyter extension to add a help attached panel to cell. Attached 
 
 ### Server side
 
-Extend help retrieving API from `get(page_name)` to `get/post(page_name, cell_data, WL_user)`
+Extend help retrieving API from `get(page_name)` to `get/post(page_name, cell_data, WL_user)`. Questions queue for assigning teachers. Commenting-answering for comments. Upload content (ipynb, html pages) with team moderation.
