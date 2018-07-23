@@ -22,7 +22,7 @@ Extend help retrieving API from `get(page_name)` to `get/post(page_name, cell_da
 5. Testing coverage
 * Server
 1. Sessions (client and server side) for store Windows.Live sessions
-2. Database migrations
+2. Database migrations #21
 3. Extend help retrieving API from `get(page_name)` to `get/post(page_name, cell_data, WL_user)`.
 4. Questions queue for assigning teachers. Commenting-answering for comments.
 5. Upload content (ipynb, html pages) with team moderation. Use git? How to be with html-reach content?
