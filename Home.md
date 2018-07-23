@@ -6,4 +6,8 @@ Welcome to the CodingTeacher wiki!
 
 ### Notebook side
 
-Write (extend) jupyter extension to add a help attached panel to cell. Attached panel could display a book-cell related help article (retrieved from web API).
+Write (extend) jupyter extension to add a help attached panel to cell. Attached panel could display a book-cell related help article (retrieved from web API) and allow to student to ask for help from teacher (create a question).
+
+### Server side
+
+Extend help retrieving API from `get(page_name)` to `get/post(page_name, cell_data, WL_user)`
